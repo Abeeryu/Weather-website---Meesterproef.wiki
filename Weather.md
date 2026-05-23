@@ -84,6 +84,14 @@ api.openweathermap.org/data/2.5/weather?q=Amsterdam&appid=API_KEY&units=metric
 ⏳ Weather UI functionality in progress  
 ⏳ Saving and loading cities in progress  
 
+# ⏭️ Next Steps
+
+- Improve weather UI design
+- Display saved cities from Supabase
+- Allow clicking saved cities to reload weather
+- Add loading and error states
+- Improve overall user experience
+
 ## Project Setup
 
 - Created SvelteKit project using npm create svelte@latest
