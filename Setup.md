@@ -84,6 +84,79 @@ api.openweathermap.org/data/2.5/weather?q=Amsterdam&appid=API_KEY&units=metric
 ⏳ Weather UI functionality in progress  
 ⏳ Saving and loading cities in progress  
 
+## Weather App Functionality
+
+The main feature of the application is a real-time weather search system.
+
+🔍 User Flow
+User enters a city name in the input field
+User submits the form
+The app sends a request to OpenWeather API
+Weather data is returned in JSON format
+The UI updates automatically with the results
+
+## Data Displayed
+
+When the request is successful, the app shows:
+
+🌍 City name
+🌡️ Temperature (in Celsius)
+☁️ Weather description
+💨 Wind speed
+
+## Error Handling
+
+The application handles different error cases:
+
+Empty input → shows “Please enter a city”
+Invalid city → shows API error message
+Failed request → prevents app crash
+
+This ensures the UI always stays stable.
+
+## State Management (SvelteKit)
+
+The app uses Svelte’s reactive state system:
+
+city → stores user input
+weather → stores API response
+error → stores error messages
+
+Example:
+
+let city = $state('');
+let weather = $state(null);
+let error = $state('');
+
+Core Logic Overview
+
+The main function responsible for fetching weather data:
+
+async function getWeather(event) {
+  event.preventDefault();
+
+  error = '';
+
+  if (!city.trim()) {
+    error = 'Please enter a city';
+    return;
+  }
+
+  const res = await fetch(
+    `https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=API_KEY&units=metric`
+  );
+
+  const data = await res.json();
+
+  if (data.cod != 200) {
+    error = data.message;
+    weather = null;
+    return;
+  }
+
+  weather = data;
+}
+
 # ⏭️ Next Steps
 
 - Improve weather UI design
