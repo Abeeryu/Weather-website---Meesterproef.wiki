@@ -1,13 +1,11 @@
-Loading state
-
 Bronnen
 
 Progressive enhance
 
 empty state
 
-components
+auto-suggestions while typing
 
+components
 also in index
 
-auto-suggestions while typing
