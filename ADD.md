@@ -1,7 +1,13 @@
 Loading state
 
-Automaticlly spelling correction
-
 Bronnen
 
 Progressive enhance
+
+empty state
+
+components
+
+also in index
+
+auto-suggestions while typing
