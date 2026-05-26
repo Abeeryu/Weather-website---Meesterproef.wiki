@@ -11,6 +11,7 @@ Loading state
 
 ## To do:
 
+moving clouds (CSS only) 🌙 dark mode toggle Weather icons (☀️ 🌧️ ❄️)
 Bronnen
 
 Progressive enhance
