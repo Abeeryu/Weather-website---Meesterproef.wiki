@@ -1,10 +1,19 @@
+## Finished:
+
+Favoraite button
+
+Delete button
+
+Empty state
+
+Loading state
+
+
+## To do:
+
 Bronnen
 
 Progressive enhance
-
-empty state
-
-auto-suggestions while typing
 
 components
 also in index
