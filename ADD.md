@@ -8,9 +8,12 @@ Empty state
 
 Loading state
 
+Container query
+
+@media (prefers-color-scheme: dark)
 
 ## To do:
-🌙 dark mode toggle Weather icons (☀️ 🌧️ ❄️)
+
 Bronnen
 
 Progressive enhance
