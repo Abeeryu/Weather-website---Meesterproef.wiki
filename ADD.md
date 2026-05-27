@@ -12,6 +12,9 @@ Container query
 
 @media (prefers-color-scheme: dark)
 
+Modern nesting
+https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Nesting/Using
+
 ## To do:
 
 Bronnen
@@ -22,4 +25,6 @@ components
 also in index
 
 Schetsen
+
+
 
