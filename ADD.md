@@ -15,16 +15,16 @@ Container query
 Modern nesting
 https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Nesting/Using
 
+components
+also in index
+
+Schetsen
+
 ## To do:
 
 Bronnen
 
 Progressive enhance
-
-components
-also in index
-
-Schetsen
 
 
 
