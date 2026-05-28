@@ -4,6 +4,12 @@ Wat doet de API?
 
 De OpenWeather API geeft live weerdata op basis van een stad.
 
+### Example request:
+
+api.openweathermap.org/data/2.5/weather?q=Amsterdam&appid=API_KEY&units=metric
+
+This allows the app to always show real-time weather information.
+
 ## Functionaliteit
 
 De gebruiker kan:
