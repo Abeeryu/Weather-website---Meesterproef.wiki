@@ -49,8 +49,11 @@ https://svelte.dev/docs/svelte/v5-migration-guide
 
 3. Hier begin ik met data op te halen (API call) van OpenWeather API
 
-`const res = await fetch(`https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=712c664b4430d30580f2d2e27501801d&units=metric`);
-const data = await res.json();`
+`const res = await fetch(
+        `https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=712c664b4430d30580f2d2e27501801d&units=metric`
+      );
+
+      const data = await res.json();`
 
 4. Met de error handling, controleer ik of de API succesvol was
 
