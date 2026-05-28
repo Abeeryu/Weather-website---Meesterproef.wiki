@@ -1,14 +1,3 @@
-# Over dit project
-
-Dit project is een weather app die ik heb gebouwd met SvelteKit. De gebruiker kan een stad ingeven en de app toont live weerdata.
-Ook kunnen gebruikers favoriete steden opslaan met Supabase.
-
-Het doel van dit project is om te leren werken met:
-
-- SvelteKit
-- API’s (OpenWeather)
-- Supabase database
-
 ## Project Setup (SvelteKit)
 
 Ik ben gestart met een nieuw SvelteKit project:
