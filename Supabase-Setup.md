@@ -58,7 +58,7 @@ Deze file verbindt de app met Supabase via environment variables.
 
 ## Environment variables
 
-Ik gebruik een **.env** file om gevoelige data te bewaren:
+Ik gebruik een **.env** file om gevoelige data te bewaren in plaats van ze direct in de code te zetten.
 
 `VITE_SUPABASE_URL=...
 VITE_SUPABASE_ANON_KEY=...
