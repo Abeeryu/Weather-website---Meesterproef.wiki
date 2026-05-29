@@ -94,3 +94,44 @@ Delete button: Elke stad heeft een remove knop:
 https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@container
 
 https://svelte.dev/docs/svelte/bind#Function-bindings
+
+## CSS nesting:
+
+Ik heb mijn code overzichtelijk gemaakt door nesting te gebruiken.
+
+### Voorbeelden in code:
+
+`.weather-card {
+  margin-top: 20px;
+  padding: 18px;
+  border-radius: 16px;
+  background: white;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+  border: 1px solid #f1f5f9;
+  container-name: weather;
+  container-type: inline-size;
+
+  .temp {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 10px 0;
+  }`
+
+`.favorite {
+  display: grid;
+
+  .favorite-city {
+    display: flex;
+
+    .delete-btn {
+      border: 1px solid red;
+    }
+  }
+}`
+
+### Bronnen:
+
+https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Nesting/Using
+
