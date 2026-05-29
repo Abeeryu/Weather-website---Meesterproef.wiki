@@ -13,8 +13,7 @@ De loading state wordt getoond terwijl de app wacht op data van de API.
 
 **Wanneer gebeurt dit?**
 
-- Wanneer de user een stad zoekt
-- Tijdens het ophalen van OpenWeather data
+Wanneer de user een stad zoekt en tijdens het ophalen van OpenWeather data
 
 ### Implementatie
 
@@ -32,6 +31,27 @@ try {
   loading = false;
 }`
 
+## Empty State
+
+De empty state wordt getoond wanneer er geen data is.
+
+**Waarom dit belangrijk is**
+
+Zonder empty state zou de gebruiker zien: een lege pagina of een lege lijst zonder uitleg.
+
+Dat is verwarrend.
+
+### Implementatie
+
+- Favorites list is leeg
+
+Als er nog geen steden opgeslagen zijn:
+
+`{#if favorites.length === 0}
+  <p class="empty">
+    You don’t have any saved cities yet
+  </p>
+{/if}`
 
 ### Bronnen:
 
