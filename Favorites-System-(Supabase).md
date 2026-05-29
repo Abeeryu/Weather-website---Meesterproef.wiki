@@ -44,3 +44,7 @@ Elke city heeft een delete knop, wanneer je klikt:
   .from("favorite_cities")
   .delete()
   .eq("id", id);`
+
+### Bronnen:
+
+https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API
