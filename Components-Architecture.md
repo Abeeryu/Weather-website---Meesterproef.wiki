@@ -6,6 +6,36 @@ Ik gebruik 3 hoofdcomponents:
 **Molecules**
 **1. WeatherSearch**
 
+Deze component is verantwoordelijk voor:
+
+- input veld, city binding en submit action
+
+De component krijgt data via props:
+
+`let { city = $bindable(), getWeather } = $props();`
+
+- city → two-way binding
+- getWeather → API call functie
+
+### Two-way binding
+
+De input is gekoppeld aan state:
+
+`bind:value={city}`
+
+Hierdoor verandert de state automatisch als de user typt.
+
+### Accessibility
+
+Ik heb een screenreader label toegevoegd:
+
+`<label for="city" class="sr-only">Enter city</label>`
+
+### Responsive design
+
+`@media (min-width: 600px) {`
+  `flex-direction: row;`
+`}`
 
 **Organisms**
 
@@ -62,3 +92,5 @@ Delete button: Elke stad heeft een remove knop:
 ### Bronnen:
 
 https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@container
+
+https://svelte.dev/docs/svelte/bind#Function-bindings
