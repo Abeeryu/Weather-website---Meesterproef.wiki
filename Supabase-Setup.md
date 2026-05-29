@@ -56,6 +56,15 @@ src/lib/supabaseClient.js
 
 Deze file verbindt de app met Supabase via environment variables.
 
+Ik gebruik dit om:
+
+- data op te halen (READ)
+- data toe te voegen (CREATE)
+- updates te doen
+- deletes te doen
+
+Ik gebruik voornamelijk Create om steden toe te voegen en Read om de favorietenlijst op te halen. Daarnaast gebruik ik ook Delete om steden uit de favorietenlijst te verwijderen.
+
 ## Environment variables
 
 Ik gebruik een **.env** file om gevoelige data te bewaren in plaats van ze direct in de code te zetten.
@@ -63,8 +72,6 @@ Ik gebruik een **.env** file om gevoelige data te bewaren in plaats van ze direc
 `VITE_SUPABASE_URL=...
 VITE_SUPABASE_ANON_KEY=...
 VITE_WEATHER_API_KEY=...`
-
-
 
 ### Bronnen:
 
@@ -77,4 +84,6 @@ https://www.youtube.com/watch?v=JZRzP5QFXV8
 https://supabase.com/docs/guides/database/secure-data
 
 https://supabase.com/docs/guides/database/postgres/row-level-security
+
+https://supabase.com/docs/reference/javascript/introduction
 
