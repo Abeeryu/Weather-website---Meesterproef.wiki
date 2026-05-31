@@ -19,6 +19,8 @@ Ik heb een eenvoudige user flow gemaakt.
 
 De user flow hielp mij om de functionaliteiten stap voor stap uit te werken.
 
+<img width="1710" height="1213" alt="Media (2)" src="https://github.com/user-attachments/assets/61bc2372-c64d-4459-a9c1-308e4fcc9e67" />
+
 # ADD FOTO
 
 ## Data die getoond wordt
