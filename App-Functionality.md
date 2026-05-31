@@ -6,10 +6,18 @@ De app is een weather search tool.
 
 ## Gebruiker flow:
 
-- User typt stad
-- Klikt search
-- Weather API wordt aangeroepen
-- Data verschijnt op scherm
+Ik heb een eenvoudige user flow gemaakt.
+
+- Gebruiker opent de applicatie
+- Gebruiker voert een stad in
+- Gebruiker klikt op "Search"
+- De applicatie haalt data op van de OpenWeather API
+- Het weer wordt getoond
+- Gebruiker kan de stad opslaan als favoriet
+- Favoriete steden worden opgeslagen in Supabase
+- Gebruiker kan een opgeslagen stad weer verwijderen
+
+De user flow hielp mij om de functionaliteiten stap voor stap uit te werken.
 
 # ADD FOTO
 
