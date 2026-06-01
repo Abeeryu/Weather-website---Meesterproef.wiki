@@ -49,8 +49,28 @@ In tegenstelling tot traditionele websites is deze Single Page Application afhan
 
 Daarom is JavaScript nodig voor volledige functionaliteit, maar blijft de structuur toegankelijk en betekenisvol.
 
+## Single Page Application uitleggen:
+
+Een SPA is een website die op één pagina blijft en alleen de inhoud verandert met JavaScript zonder te herladen.
+
+### Hoe werkt het?
+
+In een normale website met meer dan een pagina, je klikt op iets en de pagina laadt opnieuw.
+
+In een SPA, de pagina laadt maar één keer, daarna verandert alleen de inhoud met JavaScript zonder volledige refresh.
+
+### Mijn weather app:
+
+- Ik typ een stad
+- Ik klik op “Search”
+- JavaScript haalt het weer op
+- Alleen het weer op de pagina verandert
+- De pagina herlaadt niet
+
 ### Bronnen:
 
 https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement
 
 https://www.w3.org/wiki/Progressive_enhancement
+
+https://developer.mozilla.org/en-US/docs/Glossary/SPA
