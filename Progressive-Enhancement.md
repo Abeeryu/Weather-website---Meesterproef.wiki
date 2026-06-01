@@ -74,3 +74,5 @@ https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement
 https://www.w3.org/wiki/Progressive_enhancement
 
 https://developer.mozilla.org/en-US/docs/Glossary/SPA
+
+https://www.bloomreach.com/en/blog/what-is-a-single-page-application
