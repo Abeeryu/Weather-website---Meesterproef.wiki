@@ -17,4 +17,4 @@ Dit project laat frontend-ontwikkeling, API-integratie en het gebruik van een ba
 
 ## Live link:
 
-https://[splendid-conkies-0fe6af.netlify.app](https://splendid-conkies-0fe6af.netlify.app/)/
+https://github.com/Abeeryu/Weather-website---Meesterproef/wiki
