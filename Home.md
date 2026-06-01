@@ -17,4 +17,5 @@ Dit project laat frontend-ontwikkeling, API-integratie en het gebruik van een ba
 
 ## Live link:
 
-https://github.com/Abeeryu/Weather-website---Meesterproef/wiki
+https://6a1d9409ab464300844d75e0--transcendent-biscochitos-58f191.netlify.app/
+
