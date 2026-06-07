@@ -28,3 +28,17 @@ Daarna heb ik een eenvoudige user flow gemaakt. Hiermee heb ik uitgewerkt welke 
 De user flow hielp mij om de functionaliteiten stap voor stap uit te werken.
 
 <img width="1710" height="1213" alt="Media (2)" src="https://github.com/user-attachments/assets/f5989a93-450b-452c-8e1d-bcb52df13ecf" />
+
+### Fix problem UX:
+
+Tijdens het ontwerpen van de WeatherApp merkte ik dat de zoekflow niet duidelijk was voor de gebruiker, vooral wat er gebeurt nadat je een stad invult en op search klikt.
+
+Dit was een probleem in de gebruikerservaring dat de gebruiker later zou tegenkomen, dus ik moest dit oplossen.
+
+Ik heb verschillende oplossingen bedacht en deze eerst op papier geschetst om mijn ideeën duidelijk te maken. Bijvoorbeeld een basisversie, een loading state en feedback bij succes of fout.
+
+Door deze schetsen kon ik mijn ideeën visueel uitleggen en samen een betere oplossing kiezen. Ik heb ze aan mijn teamgenoten laten zien en zij begrepen meteen wat ik ermee bedoelde.
+
+Uiteindelijk heb ik een versie gebouwd met duidelijke feedback, zodat de gebruiker beter begrijpt wat er gebeurt tijdens het zoeken.
+
+<img width="2000" height="1115" alt="shared image (5)" src="https://github.com/user-attachments/assets/932f110b-1e81-4333-aea4-a84b551d22b0" />
